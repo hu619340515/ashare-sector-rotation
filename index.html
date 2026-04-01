@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>板块资金流向监控仪表板</title>
+    <meta name="description" content="实时监控五大板块资金流向变化">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap');
+        body {
+            font-family: 'JetBrains Mono', monospace;
+            background: linear-gradient(135deg, #0f1419 0%, #1a1f2e 100%);
+            color: #e6e6e6;
+        }
+        .glass-effect {
+            background: rgba(38, 43, 61, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .gradient-border {
+            position: relative;
+            background: linear-gradient(45deg, #1890ff, #722ed1);
+            padding: 1px;
+            border-radius: 8px;
+        }
+        .gradient-border > div {
+            background: #262b3d;
+            border-radius: 7px;
+        }
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+        .slide-in {
+            animation: slideIn 0.5s ease-out;
+        }
+        @keyframes slideIn {
+            from { transform: translateY(20px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    
+    <!-- Created By Deerflow branding -->
+    <a href="https://deerflow.tech" target="_blank" 
+       class="fixed bottom-4 right-4 deerflow-badge bg-dark-800/80 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-mono text-primary border border-primary/30 hover:bg-primary/20 transition-all duration-300 z-50"
+       title="Created By Deerflow">
+       <span class="text-primary">✦</span> Deerflow
+    </a>
+
+    <script type="module" src="/src/main.tsx"></script>
+</body>
+</html>

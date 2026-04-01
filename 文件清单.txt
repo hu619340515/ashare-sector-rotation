@@ -1,0 +1,5 @@
+类别	         文件
+根目录	README.md、sector_rotation_strategy.py、execute_and_report.py
+回测模块	backtest_results.py、data_processor.py、execute_backtest.py、strategy_analysis.py、requirements.txt
+因子框架	sector_rotation_factor_framework.py
+前端看板	package.json、vite.config.ts、tsconfig.json、index.html、tailwind.config.js、App.tsx、App.css
